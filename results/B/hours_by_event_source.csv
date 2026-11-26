@@ -1,0 +1,11 @@
+,drawn,real,simulated
+0 Normal Operation,0.0,2792.7,0.0
+1 Abrupt Increase of BSW,152.2,61.9,2313.8
+2 Spurious Closure of DHSV,0.0,55.2,128.3
+3 Severe Slugging,0.0,158.8,1185.8
+4 Flow Instability,0.0,689.3,0.0
+5 Rapid Productivity Loss,0.0,111.2,3580.0
+6 Quick Restriction in PCK,0.0,15.6,1616.0
+7 Scaling in PCK,672.2,2149.4,0.0
+8 Hydrate in Production Line,0.0,1322.1,608.8
+9 Hydrate in Service Line,0.0,675.9,1904.1

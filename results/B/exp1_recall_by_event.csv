@@ -1,0 +1,10 @@
+,real only | steady,real only | transient,real + simulated + drawn | steady,real + simulated + drawn | transient
+1 Abrupt Increase of BSW,0.6,0.12,0.65,0.52
+2 Spurious Closure of DHSV,1.0,0.99,1.0,0.99
+3 Severe Slugging,0.48,,0.48,
+4 Flow Instability,0.5,,0.47,
+5 Rapid Productivity Loss,0.9,0.66,0.88,0.62
+6 Quick Restriction in PCK,0.39,0.54,0.1,0.13
+7 Scaling in PCK,0.8,0.51,0.92,0.44
+8 Hydrate in Production Line,0.97,0.75,0.99,0.9
+9 Hydrate in Service Line,0.9,0.41,0.93,0.26

@@ -1,0 +1,7 @@
+data/
+results/**/features*.parquet
+results/A/synthetic_ddr/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+results/**/checkpoints*/

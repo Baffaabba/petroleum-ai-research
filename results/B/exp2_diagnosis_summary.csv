@@ -1,0 +1,3 @@
+training,macro_f1,weighted_f1
+real only,0.272,0.514
+real + simulated + drawn,0.207,0.461

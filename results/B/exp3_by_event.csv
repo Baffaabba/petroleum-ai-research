@@ -1,0 +1,10 @@
+,recordings,detected,caught_early,median_delay_min
+1 Abrupt Increase of BSW,4,0.5,0.5,175.5
+2 Spurious Closure of DHSV,22,1.0,1.0,2.0
+3 Severe Slugging,32,0.97,0.0,7.0
+4 Flow Instability,343,0.55,0.0,2.0
+5 Rapid Productivity Loss,11,0.82,0.82,3.0
+6 Quick Restriction in PCK,6,0.17,0.17,0.0
+7 Scaling in PCK,36,0.75,0.75,0.0
+8 Hydrate in Production Line,14,1.0,1.0,3.0
+9 Hydrate in Service Line,14,0.64,0.57,181.0

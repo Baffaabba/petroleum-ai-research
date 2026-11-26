@@ -1,0 +1,4 @@
+threshold,recordings,detected,caught_early_where_possible,median_delay_min,false_alarms_per_day
+0.5,482,0.697,0.85,2.0,14.191
+0.7,482,0.631,0.776,2.0,8.353
+0.9,482,0.548,0.701,4.5,6.211
